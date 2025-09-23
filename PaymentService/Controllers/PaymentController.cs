@@ -16,7 +16,7 @@ namespace PaymentService.Controllers
         {
             orderinterface = _orderinterface;
         }
-        [HttpPost]
+        [HttpPost("InsertPayment")]
         public async Task<CommonReturn> InsertPayment(PayamentDTO userDTO)
         {
             var data = await orderinterface.AddPayment(userDTO);
